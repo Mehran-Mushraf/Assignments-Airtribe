@@ -21,7 +21,7 @@ requested information. IDs are shown when records are created.
 Students and courses must be active to create an enrollment, and a student
 cannot have two active enrollments in the same course. An active enrollment
 can be completed or cancelled; historical enrollments remain visible.
-Deactivating a student or course does not change existing enrollments.
+Deactivating a student or course does not change existing enrollments. 
 
 ## Class diagram
 
